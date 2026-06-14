@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Yashwant Sharma</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>About Me</h1>
+
+    <nav aria-label="Primary Navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" aria-current="page">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <article>
+        <header>
+            <h2>My Journey</h2>
+        </header>
+
+        <p>
+            I am a Computer Science Engineering student interested in learning about
+            software engineering, artificial intelligence, and web desgning.
+        </p>
+
+        <section>
+            <h2>Education</h2>
+            <p>B.Tech in Computer Science Engineering</p>
+        </section>
+
+        <section>
+            <h2>Career Goals</h2>
+            <p>
+               Building software that helps to solve real world problems.
+            </p>
+        </section>
+
+    </article>
+
+</main>
+
+<footer>
+    <p>&copy;Yashwant Sharma</p>
+</footer>
+
+<button class="theme-toggle" onclick="toggleTheme()">
+     Theme
+</button>
+
+<script>
+function toggleTheme() {
+    document.body.classList.toggle("dark-theme");
+}
+</script>
+
+</body>
+</html>
